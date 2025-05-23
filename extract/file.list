@@ -118,6 +118,22 @@ stock-t210	bmp/verity_red_stop_1080.bmp		BMP/
 stock-t210	bmp/verity_eio_continue_720.bmp		BMP/
 stock-t210	bmp/verity_eio_continue_1080.bmp	BMP/
 
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/charged720.bmp?inline=false		BMP/charged720.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/charged810.bmp?inline=false		BMP/charged810.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/charged1200_p.bmp?inline=false		BMP/charged1200_p.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/charging720.bmp?inline=false		BMP/charging720.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/charging810.bmp?inline=false		BMP/charging810.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/charging1200_p.bmp?inline=false	BMP/charging1200_p.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/fullycharged720.bmp?inline=false	BMP/fullycharged720.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/fullycharged810.bmp?inline=false	BMP/fullycharged810.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/fullycharged1200_p.bmp?inline=false	BMP/fullycharged1200_p.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/lowbat720.bmp?inline=false		BMP/lowbat720.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/lowbat810.bmp?inline=false		BMP/lowbat810.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/lowbat1200_p.bmp?inline=false		BMP/lowbat1200_p.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/nvidia720.bmp?inline=false		BMP/nvidia720.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/nvidia810.bmp?inline=false		BMP/nvidia810.bmp
+external	https://gitlab.com/nvidia/nv-tegra/tegra/prebuilts-device-nvidia/-/raw/7e6a6ee18ac4bb2d602f8ee9903c815a36b44379/platform/t210/assets/bmp/nvidia1200_p.bmp?inline=false		BMP/nvidia1200_p.bmp
+
 # BCM Bluetooth Patchfiles
 stock-t210	vendor/firmware/bcm4350.hcd	bcm/bcm4354/BCM4350C0.hcd
 stock-t210	vendor/firmware/bcm4356a3.hcd	bcm/bcm4356/BCM4356A3.hcd
