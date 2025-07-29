@@ -331,7 +331,16 @@ function fetch_sources() {
         while read -r sname source dest; do
             if [ "${sname}" == "external" ]; then
                 mkdir -p ${TMPDIR}/extract/external;
-                if ! wget -q "${source}" -O $(realpath ${TMPDIR}/extract/external/$(basename ${dest})) --retry-on-http-error=429 --wait 10 --random-wait; then
+                if [[ "${source}" == *"format=TEXT"* ]]; then
+                  if wget -q "${source}" -O $(realpath ${TMPDIR}/downloads/$(basename ${dest}).base64) --retry-on-http-error=429 --wait 10 --random-wait; then
+                    base64 --decode ${TMPDIR}/downloads/$(basename ${dest}).base64 > $(realpath ${TMPDIR}/extract/external/$(basename ${dest}));
+                    rm ${TMPDIR}/downloads/$(basename ${dest}).base64;
+                  else
+                    echo "";
+                    echo "Failed to download ${source}";
+                    exit 1;
+                  fi;
+                elif ! wget -q "${source}" -O $(realpath ${TMPDIR}/extract/external/$(basename ${dest})) --retry-on-http-error=429 --wait 10 --random-wait; then
                     echo "";
                     echo "Failed to download ${source}";
                     exit 1;
