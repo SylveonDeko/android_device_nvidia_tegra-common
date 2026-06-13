@@ -50,7 +50,8 @@ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
 # Graphics
 ifeq ($(TARGET_GRAPHICS),mesa)
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.opengles.version=196610
+    ro.opengles.version=196610 \
+    ro.hardware.vulkan=nouveau
 endif
 
 # Media

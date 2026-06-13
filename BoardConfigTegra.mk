@@ -20,6 +20,7 @@ DEVICE_MANIFEST_FILE ?= device/nvidia/tegra-common/manifests/manifest.$(TARGET_T
 # Graphics
 ifeq ($(TARGET_GRAPHICS),mesa)
 BOARD_MESA3D_GALLIUM_DRIVERS += nouveau tegra
+BOARD_MESA3D_VULKAN_DRIVERS += nouveau
 endif
 
 # Wifi
