@@ -23,6 +23,11 @@ on init
     # create directory for mounting calibration partition
     mkdir /mnt/vendor/factory 0755 root system
 
+on property:init.svc.vendor.lkm_loader=stopped
+    # Start bootanimation class
+    start bootanim
+    class_start animation
+
 on fs
 # mount console ramooops
    mount pstore pstore /sys/fs/pstore
