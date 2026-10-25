@@ -13,6 +13,7 @@ import /vendor/etc/init/hw/init.comms.rc
 
 on early-init
     mount debugfs debugfs /sys/kernel/debug mode=0755
+    exec u:r:modprobe:s0 -- /system/bin/modprobe -d /system/lib/modules zram.ko
 
 on init
     mkdir /dev/camera 0755 media camera
