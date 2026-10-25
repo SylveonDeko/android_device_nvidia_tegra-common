@@ -75,6 +75,8 @@ DEVICE_PACKAGE_OVERLAYS += \
 else
 DEVICE_PACKAGE_OVERLAYS += \
     device/nvidia/tegra-common/overlay
+PRODUCT_COPY_FILES += \
+    device/nvidia/tegra-common/devicestate/device_state_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/devicestate/device_state_configuration.xml
 endif
 
 # Soong namespaces
